@@ -43,3 +43,5 @@ One **SETTINGS** subnode inside **EDITORSCENERY** can contain these values:
 | vesselRotation                       | Quaternion (x, y, z, w) of floats    | Same as above, but as quaternion. Takes priority if Euler angles are specified too, consistenly with GAMEOBJECTs. |
 | cameraMaxDisplaceX                   | float                                | **ONLY RELEVANT IN SPH, IGNORED IN VAB**. Maximum sideway movement of camera in X direction. |
 | cameraMaxDisplaceZ                   | float                                | **ONLY RELEVANT IN SPH, IGNORED IN VAB**. Maximum sideway movement of camera in Z direction. |
+
+If multiple SETTINGS nodes exist, whichever is first found by the parser takes effect.
