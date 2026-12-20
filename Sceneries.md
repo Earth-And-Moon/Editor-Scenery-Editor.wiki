@@ -1,5 +1,3 @@
-# Sceneries
-
 Sceneries are presets that a user can choose from in the scenery selector opened by clicking the toolbar icon in the VAB or SPH.
 
 
@@ -22,6 +20,7 @@ An unlimited number of **GAMEOBJECT** subnodes inside **EDITORSCENERY** can cont
 | name                                 | string                               | A name for this GameObject, recommended when using this as a parent. |
 | parent                               | string                               | A name of (any) another GameObject to use as parent. If not defined, reparents to a shared game object located at the origin of the scene. Does not have to be a game object defined by this scenery, so this can be added to the camera or whatever (**VAB camera pivot** and **SPH camera pivot**). |
 | requireParentActive                  | boolean (true or false)              | Whether **parent** game object must be active to reparent. If it is not, then this game object will be not be spawned. |
+| model                                | path relative to GameData            | Path to a model to use for this game object, similar to PART definitions. |
 | position                             | Vector3 (x, y, z) of floats          | Local position. |
 | rotationEuler                        | Vector3 (x, y, z) of floats (deg)    | Local rotation as Euler angles. |
 | rotation                             | Quaternion (x, y, z, w) of floats    | Local rotation. If this and Euler angles are defined, this enjoys higher priority. |
