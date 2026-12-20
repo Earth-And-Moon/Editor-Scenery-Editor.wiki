@@ -1,5 +1,3 @@
-# Settings
-
 A global node that defines settings. Only one of this node should exist. ESE takes whichever settings node it finds first if multiple exist. This is untested behavior.
 
 | Name                                 | Type                                 | Explanation                          |
