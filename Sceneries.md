@@ -26,7 +26,7 @@ An unlimited number of **GAMEOBJECT** subnodes inside **EDITORSCENERY** can cont
 | rotation                             | Quaternion (x, y, z, w) of floats    | Local rotation. If this and Euler angles are defined, this enjoys higher priority. |
 | scale                                | Vector3 (x, y, z) of floats          | Local scale for this game object. |
 
-One **SETTING** subnode inside **EDITORSCENERY** can contain these values:
+One **SETTINGS** subnode inside **EDITORSCENERY** can contain these values:
 
 | Name                                 | Type                                 | Explanation                          |
 | ------------------------------------ | ------------------------------------ | ------------------------------------ |
