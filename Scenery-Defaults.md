@@ -1,0 +1,1 @@
+There can be two nodes, one named **EDITORSCENERY_DEFAULTS_VAB**, the other **EDITORSCENERY_DEFAULTS_SPH**, that have the same shape as **EDITORSCENERY** nodes (see the Sceneries page) that define values to use in case a scenery preset does not define those, fallback values with other words.
