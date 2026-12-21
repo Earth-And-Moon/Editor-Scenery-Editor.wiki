@@ -1,1 +1,1 @@
-During the creation of this mod, AI was used to debug code and to get jump off points for some parts of the code. AI was used as an assistant, not as a slave. Every line of code was manually written, reviewed or modified.
+During the creation of this mod, AI was used to help debugging code (by evaluating log results and giving suggestions) and to get jump off points for some parts of the code. AI was used as an assistant, not as a slave. Every line of code was manually written, reviewed or modified.
